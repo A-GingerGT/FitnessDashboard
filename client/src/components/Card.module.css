@@ -1,0 +1,12 @@
+.card {
+  background: #d1d1d1;
+  border: 1px solid #979797;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.body {
+  margin-top: 0.5rem;
+}
